@@ -1,0 +1,229 @@
+﻿id;date;reseau;texte
+P001;2026-12-01;LinkedIn;Premier café sur le campus, la vue est belle ce matin.
+P002;2026-12-01;Instagram;Une place se libère pour le stage à Rabat.
+P003;2026-12-01;Instagram;Le bus est encore en retard. #transport
+P004;2026-12-01;LinkedIn;Bravo au club robotique pour la démo !
+P005;2026-12-01;Instagram;La bibliothèque ferme à 19 h cette semaine.
+P006;2026-12-01;Instagram;Super accueil au forum des entreprises.
+P007;2026-12-01;Instagram;La file à la cafétéria est trop longue. #campus
+P008;2026-12-01;Instagram;L'atelier Python de ce soir était très clair.
+P009;2026-12-02;LinkedIn;Qui vient au forum demain matin ?
+P010;2026-12-02;Instagram;Merci pour les offres de stage partagées en cours.
+P011;2026-12-02;LinkedIn;La nouvelle salle de sport est géniale.
+P012;2026-12-02;X;Le trajet de Casa est plus rapide en train. #transport
+P013;2026-12-02;Facebook;Dossier de bourse déposé au secrétariat.
+P014;2026-12-02;Instagram;Je n'aime pas le nouvel horaire du bus. #transport
+P015;2026-12-02;LinkedIn;Une séance de robotique est prévue à midi.
+P016;2026-12-02;Facebook;Bonne ambiance à la bibliothèque.
+P017;2026-12-02;Instagram;Le wifi du campus est lent dans le hall.
+P018;2026-12-02;Instagram;Très bon premier cours de Python.
+P019;2026-12-02;Instagram;La liste des exposants du forum est en ligne.
+P020;2026-12-02;Instagram;J'adore la terrasse du campus.
+P021;2026-12-02;Instagram;Le club photo se réunit en salle 4.
+P022;2026-12-02;Facebook;Enfin un espace calme, merci ! #campus
+P023;2026-12-03;LinkedIn;Début du tournoi de foot à 15 h. #sport
+P024;2026-12-03;X;Ce support de Python est vraiment utile.
+P025;2026-12-03;Facebook;Le forum était bien organisé.
+P026;2026-12-03;Instagram;Le train a pris du retard. #transport
+P027;2026-12-03;LinkedIn;Mon entretien de stage est passé, je suis contente !
+P028;2026-12-03;LinkedIn;Les horaires de la bibliothèque ont changé.
+P029;2026-12-03;LinkedIn;La présentation du club débat était passionnante.
+P030;2026-12-03;X;Le terrain de sport n'est pas mauvais du tout.
+P031;2026-12-03;Facebook;Rendez-vous devant le campus à huit heures.
+P032;2026-12-03;Instagram;Déçu par les stands du forum cette année.
+P033;2026-12-03;Facebook;Le robot suit enfin la ligne, bravo ! #robotique
+P034;2026-12-04;LinkedIn;Le campus est agréable quand il fait beau.
+P035;2026-12-04;Instagram;Le formulaire de stage est bloqué sur mon téléphone.
+P036;2026-12-04;Instagram;Le cours sur les fichiers Python commence à 10 h.
+P037;2026-12-04;Instagram;Excellente initiative du club de lecture.
+P038;2026-12-04;LinkedIn;Dommage pour la fermeture du terrain. #sport
+P039;2026-12-04;X;La navette gratuite est pratique. #transport
+P040;2026-12-04;Facebook;Le plan du forum est affiché à l'entrée.
+P041;2026-12-04;X;Cette rencontre avec les anciens était formidable. #forum
+P042;2026-12-04;Instagram;La bibliothèque ouvre aussi le samedi ?
+P043;2026-12-04;X;Pas de problème pour imprimer mon dossier de bourse.
+P044;2026-12-04;Facebook;Je cherche des exemples de CV pour mon stage.
+P045;2026-12-04;X;J'aime les exercices de robotique en équipe.
+P046;2026-12-04;X;Un super match de basket ce soir. #sport
+P047;2026-12-04;Facebook;Le site de réservation est en panne. #bibliothèque
+P048;2026-12-04;Instagram;Merci au club pour le prêt de matériel.
+P049;2026-12-04;Facebook;Le forum reprend dans vingt minutes.
+P050;2026-12-04;Facebook;Très bonne expérience sur le campus cette semaine.
+P051;2026-12-05;X;Nouvel atelier du club photo vendredi.
+P052;2026-12-05;Instagram;Un bug dans mon script de tri. #python
+P053;2026-12-05;Instagram;Les places de parking du campus sont numérotées.
+P054;2026-12-05;Facebook;Pas très clair ce planning du forum.
+P055;2026-12-05;Facebook;Merci à la lauréate qui a relu mon dossier de stage.
+P056;2026-12-05;Instagram;Le labo de robotique est bien équipé.
+P057;2026-12-05;Facebook;La salle de sport sera libre après 16 h.
+P058;2026-12-05;Instagram;Le bus est passé sans retard. #transport
+P059;2026-12-05;Facebook;L'espace individuel de la bibliothèque est parfait.
+P060;2026-12-05;Instagram;Les inscriptions au forum sont ouvertes jusqu'à midi.
+P061;2026-12-05;LinkedIn;J'ai aimé la visite du campus avec les lycéens.
+P062;2026-12-05;LinkedIn;Le repas était froid aujourd'hui. #campus
+P063;2026-12-05;Facebook;Belle victoire de notre équipe de volley. #sport
+P064;2026-12-06;Facebook;Une nouvelle offre de stage en génie électrique.
+P065;2026-12-06;Instagram;Le club de débat recrute des membres.
+P066;2026-12-06;Instagram;Bravo pour la finale du tournoi ! #sport
+P067;2026-12-06;LinkedIn;Je révise Python avec un groupe à la bibliothèque.
+P068;2026-12-06;Instagram;Le trajet en bus est fatigant. #transport
+P069;2026-12-06;Instagram;Le guide du forum est pratique pour préparer ses questions.
+P070;2026-12-06;LinkedIn;Les bancs du campus ont été repeints.
+P071;2026-12-06;X;J'adore le montage vidéo du club photo.
+P072;2026-12-06;Instagram;Une journée de robotique réussie !
+P073;2026-12-07;LinkedIn;La séance de sport est annulée pour cause de pluie.
+P074;2026-12-07;LinkedIn;Belle matinée de révision sur le campus.
+P075;2026-12-07;Facebook;Le délai pour demander la bourse est prolongé.
+P076;2026-12-07;Facebook;Merci pour la correction des exercices Python.
+P077;2026-12-07;Instagram;Le club théâtre répète dans le petit amphi.
+P078;2026-12-07;Facebook;Ma convention de stage est prête.
+P079;2026-12-07;Facebook;Trouver le stand au forum a été difficile.
+P080;2026-12-07;Instagram;Le covoiturage depuis Mohammedia est pratique. #transport
+P081;2026-12-07;Instagram;La bibliothèque est silencieuse ce matin.
+P082;2026-12-07;Instagram;Le nouveau capteur est efficace. #robotique
+P083;2026-12-07;Instagram;Je n'ai pas aimé la fermeture anticipée du foyer. #campus
+P084;2026-12-07;Facebook;Le résumé du forum est disponible sur le groupe.
+P085;2026-12-07;X;Bon courage aux équipes de sport !
+P086;2026-12-07;Facebook;Stage trouvé, merci aux anciens de la promo.
+P087;2026-12-07;Facebook;Notre robot a terminé le parcours, génial ! #robotique
+P088;2026-12-08;X;Le hackathon du campus vient d'être annoncé ! #hackathon
+P089;2026-12-08;Instagram;Un premier entretien de stage très intéressant.
+P090;2026-12-08;LinkedIn;La fiche sur les dictionnaires Python est claire.
+P091;2026-12-08;Instagram;Le nouveau kit de robotique est arrivé au labo.
+P092;2026-12-08;Instagram;Notre équipe cherche un designer. #hackathon
+P093;2026-12-08;LinkedIn;La navette du campus est en retard. #transport
+P094;2026-12-08;X;Un atelier CV utile pour décrocher un stage.
+P095;2026-12-08;Instagram;Bonne nouvelle pour les places en bibliothèque.
+P096;2026-12-08;Facebook;Pas de réponse à ma demande de bourse.
+P097;2026-12-08;Instagram;Le club de robotique prépare son prototype.
+P098;2026-12-08;X;Super sujet pour le hackathon de cette année ! #hackathon
+P099;2026-12-08;Instagram;Stage à Tanger, quelqu'un a un contact ?
+P100;2026-12-09;LinkedIn;Le planning du hackathon est bien pensé. #hackathon
+P101;2026-12-09;Facebook;J'ai adoré l'atelier de robotique.
+P102;2026-12-09;Instagram;La bibliothèque est ouverte pendant la pause.
+P103;2026-12-09;Facebook;Notre projet Python avance bien.
+P104;2026-12-09;LinkedIn;Le lien pour candidater au stage est bloqué.
+P105;2026-12-09;LinkedIn;Ce club organise une collecte de livres.
+P106;2026-12-09;Facebook;Le jury du hackathon se présente ce soir. #hackathon
+P107;2026-12-09;Facebook;Nouvelle piste pour un stage en automatisme.
+P108;2026-12-09;Instagram;Le campus est très beau sous la pluie.
+P109;2026-12-09;X;Bravo aux bénévoles du forum pour les photos !
+P110;2026-12-09;Facebook;Bus complet, trajet compliqué ce matin. #transport
+P111;2026-12-09;Instagram;Un excellent exemple de rapport de stage.
+P112;2026-12-09;Facebook;Le premier défi de robotique démarre à 14 h.
+P113;2026-12-09;LinkedIn;La conférence de ce matin était passionnante. #campus
+P114;2026-12-09;Instagram;Le code Python est plus clair après la correction.
+P115;2026-12-09;LinkedIn;On sera quatre pour le hackathon. #hackathon
+P116;2026-12-09;LinkedIn;Une erreur sur mon attestation de bourse.
+P117;2026-12-09;Facebook;Mon encadrant de stage m'a donné un conseil utile.
+P118;2026-12-09;LinkedIn;Bonne séance de sport après les cours.
+P119;2026-12-09;Facebook;Les prises de la bibliothèque ont été réparées.
+P120;2026-12-10;Facebook;Je partage des offres de stage en développement.
+P121;2026-12-10;Facebook;Le club robotique a une nouvelle imprimante 3D.
+P122;2026-12-10;LinkedIn;Ce tutoriel Python est excellent.
+P123;2026-12-10;Instagram;Pas mal le nouveau logo du hackathon ! #hackathon
+P124;2026-12-10;Facebook;Les navettes passent toutes les heures. #transport
+P125;2026-12-10;Instagram;Le suivi de ma candidature de stage est lent.
+P126;2026-12-10;Instagram;Présentation du projet de robotique à 17 h.
+P127;2026-12-10;X;Merci pour les invitations au forum.
+P128;2026-12-10;LinkedIn;Très belle lumière sur le campus en fin de journée.
+P129;2026-12-10;Instagram;Deux mentors rejoignent le hackathon. #hackathon
+P130;2026-12-10;Facebook;La file au guichet de la bourse est longue.
+P131;2026-12-10;LinkedIn;Un bon retour sur mon CV de stage.
+P132;2026-12-10;X;Le cours de sport est déplacé au gymnase.
+P133;2026-12-10;Facebook;Le local du club musique est trop bruyant.
+P134;2026-12-10;Instagram;Première simulation réussie sous Python.
+P135;2026-12-10;Facebook;La nouvelle carte du campus est utile.
+P136;2026-12-10;LinkedIn;On a réservé notre table pour le hackathon. #hackathon
+P137;2026-12-11;Facebook;Le stage de fin d'année commence en avril.
+P138;2026-12-11;Instagram;Démo de robotique incroyable cet après-midi.
+P139;2026-12-11;Facebook;Le club d'informatique anime le hackathon. #hackathon
+P140;2026-12-11;LinkedIn;J'adore les défis de programmation en équipe. #python
+P141;2026-12-11;Instagram;La bibliothèque manque de places à midi.
+P142;2026-12-11;Instagram;Le repas du campus était bon aujourd'hui.
+P143;2026-12-11;LinkedIn;Nouveau parcours de test pour la robotique.
+P144;2026-12-11;LinkedIn;Très bonne simulation d'entretien de stage.
+P145;2026-12-11;Instagram;Le trajet est difficile avec les travaux. #transport
+P146;2026-12-11;X;Les sujets du hackathon sont en ligne. #hackathon
+P147;2026-12-11;LinkedIn;Inscription au stage validée, je suis heureux.
+P148;2026-12-11;Facebook;La bourse a été versée ce matin.
+P149;2026-12-11;Facebook;Le club organise un atelier de dessin en plein air.
+P150;2026-12-11;Facebook;La présentation des sponsors était trop longue. #hackathon
+P151;2026-12-11;Facebook;On expose nos cartes électroniques au forum.
+P152;2026-12-11;X;L'ambiance du campus est sympa le vendredi.
+P153;2026-12-11;Instagram;La séance sur les listes Python est utile.
+P154;2026-12-11;LinkedIn;Qui peut relire ma lettre de stage ?
+P155;2026-12-11;X;La finale de robotique sera retransmise en amphi.
+P156;2026-12-11;Facebook;J'ai un problème de connexion sur le campus.
+P157;2026-12-11;Instagram;Une rencontre motivante avec mon tuteur de stage.
+P158;2026-12-11;Facebook;Bravo aux coureurs du club de sport.
+P159;2026-12-11;Instagram;Le défi du soir est original ! #hackathon
+P160;2026-12-12;X;Dernière répétition avant la démo de robotique.
+P161;2026-12-12;Instagram;Le nouveau règlement du hackathon est clair. #hackathon
+P162;2026-12-12;Instagram;Un stage de deux mois est proposé à Casablanca.
+P163;2026-12-12;Facebook;Les tables de la bibliothèque sont pratiques pour travailler en groupe.
+P164;2026-12-12;Facebook;Le bus du matin n'est pas rapide. #transport
+P165;2026-12-12;X;Très belle initiative pour le tri sur le campus.
+P166;2026-12-12;Facebook;Le club partage ses notes de Python.
+P167;2026-12-12;X;Mon stage est confirmé, merci à tous.
+P168;2026-12-12;Instagram;Dommage que le gymnase ferme si tôt. #sport
+P169;2026-12-12;Facebook;Un nouveau bras articulé au labo de robotique.
+P170;2026-12-12;Instagram;Le stand restauration est top. #hackathon
+P171;2026-12-12;Instagram;J'aime le format des entretiens du forum.
+P172;2026-12-12;Instagram;Des conseils pour le premier jour de stage ?
+P173;2026-12-12;LinkedIn;Les exercices Python de cette semaine sont difficiles.
+P174;2026-12-12;Facebook;Excellente idée de réunir les promos pour le hackathon. #hackathon
+P175;2026-12-12;Instagram;Le campus accueille les familles demain.
+P176;2026-12-13;Instagram;C'est parti pour la dernière journée du hackathon ! #hackathon
+P177;2026-12-13;Facebook;La présentation du club robotique était excellente.
+P178;2026-12-13;Instagram;Des recruteurs proposent un stage en maintenance.
+P179;2026-12-13;Facebook;Mon dossier de bourse est toujours bloqué.
+P180;2026-12-13;Facebook;J'aime travailler sur le campus le week-end.
+P181;2026-12-13;LinkedIn;Le premier prototype tourne enfin, bravo ! #hackathon
+P182;2026-12-13;Instagram;Le capteur de distance est en panne. #robotique
+P183;2026-12-13;X;Merci pour cette offre de stage près de chez moi.
+P184;2026-12-13;LinkedIn;La bibliothèque sera fermée pour inventaire.
+P185;2026-12-13;X;Ça tourne sans erreur sur ma machine. #python
+P186;2026-12-13;Instagram;Nouveau groupe de covoiturage au départ de Rabat. #transport
+P187;2026-12-13;Instagram;Les équipes du hackathon ont trois minutes pour convaincre. #hackathon
+P188;2026-12-13;Instagram;Pas satisfait de mon entretien de stage.
+P189;2026-12-13;Instagram;Une finale de robotique vraiment passionnante.
+P190;2026-12-13;Instagram;Le club photo publie les portraits des participants.
+P191;2026-12-13;Instagram;Le jury a retenu notre projet, je suis content ! #hackathon
+P192;2026-12-13;Instagram;Exercices sur les fonctions Python disponibles ce soir.
+P193;2026-12-13;LinkedIn;Une belle opportunité de stage en industrie.
+P194;2026-12-13;Facebook;Le match de foot du campus est reporté. #sport
+P195;2026-12-13;Instagram;Le forum des diplômés a lieu en mars.
+P196;2026-12-13;X;Je cherche un binôme pour le prochain atelier de robotique.
+P197;2026-12-13;LinkedIn;La date limite de candidature au stage est demain.
+P198;2026-12-13;Instagram;Le classement du hackathon est affiché au foyer. #hackathon
+P199;2026-12-13;X;Bonne idée de publier les corrigés en Python.
+P200;2026-12-13;Instagram;Le bruit est gênant dans le hall du campus.
+P201;2026-12-13;Facebook;Un grand merci aux mentors du hackathon. #hackathon
+P202;2026-12-14;Instagram;Une nouvelle semaine commence sur le campus.
+P203;2026-12-14;Instagram;Le montage de la vidéo du hackathon est réussi. #hackathon
+P204;2026-12-14;Instagram;Je n'ai jamais aimé les longs trajets en bus. #transport
+P205;2026-12-14;Instagram;Le club annonce un atelier CV pour les demandes de stage.
+P206;2026-12-14;Instagram;Les tests de robotique sont terminés.
+P207;2026-12-14;LinkedIn;Le support de Python est disponible en PDF.
+P208;2026-12-14;Facebook;J'ai trouvé un stage à Mohammedia, merci pour vos contacts !
+P209;2026-12-14;Facebook;Le site de la bourse est en panne ce matin.
+P210;2026-12-14;Facebook;Belle photo de groupe après le hackathon. #hackathon
+P211;2026-12-14;Facebook;Le plan de la bibliothèque est affiché au premier étage.
+P212;2026-12-14;LinkedIn;Notre tuteur de stage est très sympa.
+P213;2026-12-14;X;Une démonstration de robotique qui donne envie de participer.
+P214;2026-12-14;X;Le terrain de sport est libre à 18 h.
+P215;2026-12-14;Instagram;L'accueil au forum n'était pas bon.
+P216;2026-12-14;LinkedIn;Bravo à toute l'équipe du hackathon ! #hackathon
+P217;2026-12-14;X;Il reste deux places de stage en conception mécanique.
+P218;2026-12-14;Facebook;Le trajet en train est agréable aujourd'hui. #transport
+P219;2026-12-14;Instagram;Une séance de Python avec des exemples du quotidien.
+P220;2026-12-14;Instagram;Le nouveau local du club est parfait.
+P221;2026-12-14;LinkedIn;Retour sur les projets primés au hackathon. #hackathon
+P222;2026-12-14;Instagram;L'atelier de robotique était excellent ce matin.
+P223;2026-12-14;LinkedIn;Très bonne nouvelle, ma convention de stage est signée !
+P003;2026-12-01;Instagram;Le bus est encore en retard. #transport
+P127;2026-12-10;X;Merci pour les invitations au forum.
+P224;2026-12-32;X;Bilan du mois.
+P225;2026-12-14;Instagram;  
+;2026-12-14;LinkedIn;Conférence demain.

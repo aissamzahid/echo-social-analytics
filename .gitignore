@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Réglages locaux et fichiers générés
+/donnees/preferences.json
+/donnees/preferences.tmp
+/exports/
+/output/
+/tmp/
+.env
+
+# Éditeurs et système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

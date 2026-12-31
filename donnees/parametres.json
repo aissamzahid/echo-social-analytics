@@ -1,0 +1,11 @@
+{
+  "seuil": 30,
+  "positifs": [
+    "adorable", "adore", "aime", "agréable", "amusant", "apprécie", "beau", "belle", "bien", "bon", "bonne", "bravo", "clair", "claire", "content", "contente", "efficace", "excellent", "excellente", "facile", "formidable", "génial", "géniale", "heureux", "impeccable", "incroyable", "intéressant", "intéressante", "merci", "motivant", "motivante", "original", "parfait", "parfaite", "passionnant", "pratique", "rapide", "réussi", "réussie", "satisfait", "super", "sympa", "top", "utile"
+  ],
+  "negatifs": [
+    "absent", "annulé", "annulée", "bloqué", "bloquée", "bruyant", "bug", "cher", "chère", "compliqué", "compliquée", "confus", "décevant", "décevante", "déçu", "déçue", "déteste", "difficile", "dommage", "ennuyeux", "erreur", "fatigant", "froid", "inutile", "lent", "lente", "long", "longue", "mal", "mauvais", "mauvaise", "nul", "nulle", "panne", "problème", "retard", "stress", "triste", "vide"
+  ],
+  "negations": ["pas", "jamais", "aucun", "aucune", "sans", "ni"],
+  "mots_cles": ["campus", "stage", "robotique", "transport", "forum", "sport", "bibliothèque", "python", "bourse", "club"]
+}

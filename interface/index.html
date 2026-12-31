@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Écho · Veille sociale</title>
+  <link rel="icon" href="/logo.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/graphiques.js"></script>
+  <script defer src="/ecran.js"></script>
+</head>
+<body>
+  <aside id="menu">
+    <a class="logo" href="#accueil"><img src="logo.svg" alt="">Écho</a>
+    <nav aria-label="Navigation principale">
+      <h3>Analyse</h3>
+      <a href="#accueil" data-icone="grille">Vue d’ensemble</a>
+      <a href="#publications" data-icone="messages">Publications</a>
+      <a href="#tendances" data-icone="hausse">Tendances</a>
+      <a href="#rapports" data-icone="rapport">Rapports</a>
+      <h3>Gestion</h3>
+      <a href="#import" data-icone="base">Import des données</a>
+      <a href="#reglages" data-icone="options">Lexiques et seuil</a>
+    </nav>
+    <div class="bas">
+      <a class="fichier" href="#import"><span><i></i>Source locale</span><small id="nom"></small></a>
+      <svg id="onde" viewBox="0 0 230 100" aria-hidden="true"></svg>
+      <div class="auteurs"><div><b>AK</b><b>AZ</b></div><span>Abdessamad KARKOURI<br>Aissam ZAHID</span></div>
+    </div>
+  </aside>
+  <div id="cache" hidden></div>
+  <main>
+    <header>
+      <button id="mobile" class="carre" data-icone="menu" aria-label="Navigation"></button>
+      <h1 id="titre">Vue d’ensemble</h1>
+      <div id="actions">
+        <div class="rel">
+          <button id="periode" data-icone="date" aria-expanded="false"><span>Dates</span></button>
+          <form id="dates" class="popup" hidden>
+            <strong>Période d’analyse</strong>
+            <div class="ligne"><button type="button" id="tout">Toutes les dates</button><button type="button" id="sept">7 derniers jours</button></div>
+            <div class="ligne"><label>Du<input id="debut" type="date" required></label><label>Au<input id="fin" type="date" required></label></div>
+            <button class="primaire" type="submit">Appliquer</button>
+          </form>
+        </div>
+        <div class="rel">
+          <button class="primaire" id="export" data-icone="telecharger" aria-expanded="false">Exporter</button>
+          <div class="popup liste" id="exports" hidden>
+            <a data-icone="tableau" id="bilan">Bilan quotidien (.csv)</a>
+            <a data-icone="messages" id="exposts">Publications (.csv)</a>
+            <a data-icone="hausse" id="extags">Tendances (.csv)</a>
+            <a data-icone="mail" href="#rapports">Rapport hebdomadaire</a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div id="filtres">
+      <label class="champ recherche" data-icone="chercher"><input id="mot" type="search" placeholder="Rechercher un mot-clé…" aria-label="Mot-clé" maxlength="120"></label>
+      <label class="champ" data-icone="monde"><select id="reseau" aria-label="Réseau"><option value="">Tous les réseaux</option></select></label>
+      <label class="champ" data-icone="sourire"><select id="avis" aria-label="Sentiment"><option value="">Tous les sentiments</option><option>Positif</option><option>Neutre</option><option>Négatif</option></select></label>
+      <button id="reset" class="carre" data-icone="reset" title="Réinitialiser les filtres" aria-label="Réinitialiser les filtres"></button>
+    </div>
+    <section id="contenu" aria-live="polite">Lecture des publications…</section>
+    <footer>Écho <span id="note"></span></footer>
+  </main>
+  <dialog id="detail"></dialog>
+  <div id="info" role="status" hidden></div>
+</body>
+</html>
